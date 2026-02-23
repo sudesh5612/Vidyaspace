@@ -1,0 +1,1 @@
+ALTER TABLE "test_submissions" ALTER COLUMN "status" SET DEFAULT 'NOT_STARTED';
