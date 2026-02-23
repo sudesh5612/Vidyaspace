@@ -1,0 +1,4 @@
+CREATE TYPE "public"."test_category" AS ENUM('JEE', 'JEE_MAIN', 'JEE_ADVANCED', 'NEET', 'NEET_UG', 'NEET_PG', 'STATE_BOARD', 'CBSE', 'ICSE', 'RRB', 'RRB_NTPC', 'RRB_JE', 'IBPS', 'IBPS_PO', 'IBPS_CLERK', 'IBPS_RRB', 'SSC', 'SSC_CGL', 'SSC_CHSL', 'UPSC', 'GATE', 'CAT', 'CLAT', 'OTHER');--> statement-breakpoint
+CREATE TYPE "public"."test_type" AS ENUM('FULL_LENGTH', 'SECTION_WISE', 'FULL_LENGTH_COMPREHENSIVE', 'SECTION_WISE_COMPREHENSIVE');--> statement-breakpoint
+ALTER TABLE "tests" ADD COLUMN "test_type" "test_type" DEFAULT 'FULL_LENGTH' NOT NULL;--> statement-breakpoint
+ALTER TABLE "tests" ADD COLUMN "categories" jsonb DEFAULT '[]'::jsonb NOT NULL;
